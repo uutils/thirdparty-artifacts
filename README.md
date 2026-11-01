@@ -13,6 +13,15 @@ checksum.
 | `diffutils-3.12` | https://ftp.gnu.org/gnu/diffutils/ | GPL-3.0-or-later | uutils/diffutils `tests/run-upstream-testsuite.sh` |
 | `tar-1.35` | https://ftp.gnu.org/gnu/tar/ | GPL-3.0-or-later | uutils/tar `util/build-gnu.sh` |
 | `busybox-arch-1.36.1-4` | https://archlinux.org/packages/extra/x86_64/busybox/ | GPL-2.0-only | uutils/coreutils `util/run-gnu-tests-smack-ci.sh` |
+| `grep-3.12` | https://ftp.gnu.org/gnu/grep/ | GPL-3.0-or-later | uutils/grep `util/fetch-gnu.sh` |
+| `findutils-4.11.0` | https://ftp.gnu.org/gnu/findutils/ | GPL-3.0-or-later | uutils/findutils GNU testsuite |
+| `coreutils-ppa-9.12-0ubuntu1-ppa1` | https://launchpad.net/~bamf0/+archive/ubuntu/coreutils-reference | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters (`CONTRIBUTING.md`) |
+
+The `coreutils-ppa-*` release is a pre-built GNU coreutils `.deb` for Ubuntu,
+so that bug reporters can compare with the latest GNU release even when their
+distribution ships an older one. On any distribution, extract it with
+`dpkg-deb -x gnu-coreutils_*.deb out/` (or `ar x` then `tar xf data.tar.*`)
+and run the tools from `out/usr/bin/` (they are prefixed with `gnu`).
 
 Files are downloaded from
 `https://github.com/uutils/thirdparty-artifacts/releases/download/<release>/<file>`,
