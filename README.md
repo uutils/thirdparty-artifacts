@@ -5,7 +5,8 @@ depend on the availability of the upstream download servers.
 
 The files are attached to the GitHub releases of this repository, one release
 per upstream version (e.g. `diffutils-3.12`). They are byte-identical to the
-upstream releases: consumers must keep verifying them against a pinned
+upstream releases, except for the `coreutils-uutils-*` packages, which we build
+ourselves (see the release notes): consumers must keep verifying them against a pinned
 checksum.
 
 | Release | Source | License | Used by |
@@ -16,8 +17,9 @@ checksum.
 | `grep-3.12` | https://ftp.gnu.org/gnu/grep/ | GPL-3.0-or-later | uutils/grep `util/fetch-gnu.sh` |
 | `findutils-4.11.0` | https://ftp.gnu.org/gnu/findutils/ | GPL-3.0-or-later | uutils/findutils GNU testsuite |
 | `coreutils-ppa-9.12-0ubuntu1-ppa1` | https://launchpad.net/~bamf0/+archive/ubuntu/coreutils-reference | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters (`CONTRIBUTING.md`) |
+| `coreutils-uutils-9.13-0ubuntu1-uutils1` | Built by uutils from https://ftp.gnu.org/gnu/coreutils/ with the packaging of the PPA above | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters |
 
-The `coreutils-ppa-*` release is a pre-built GNU coreutils `.deb` for Ubuntu,
+The `coreutils-ppa-*` and `coreutils-uutils-*` releases are pre-built GNU coreutils `.deb`s for Ubuntu,
 so that bug reporters can compare with the latest GNU release even when their
 distribution ships an older one. On any distribution, extract it with
 `dpkg-deb -x gnu-coreutils_*.deb out/` (or `ar x` then `tar xf data.tar.*`)
