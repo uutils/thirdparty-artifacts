@@ -18,6 +18,8 @@ checksum.
 | `findutils-4.11.0` | https://ftp.gnu.org/gnu/findutils/ | GPL-3.0-or-later | uutils/findutils GNU testsuite |
 | `coreutils-ppa-9.12-0ubuntu1-ppa1` | https://launchpad.net/~bamf0/+archive/ubuntu/coreutils-reference | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters (`CONTRIBUTING.md`) |
 | `coreutils-uutils-9.13-0ubuntu1-uutils1` | Built by uutils from https://ftp.gnu.org/gnu/coreutils/ with the packaging of the PPA above | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters |
+| `busybox-1.38.0` | https://busybox.net/downloads/ | GPL-2.0-only | uutils/coreutils `GNUmakefile` (BusyBox test suite) |
+| `toybox-0.8.15` | https://landley.net/toybox/downloads/ | 0BSD | uutils/coreutils `GNUmakefile` (Toybox test suite) |
 
 The `coreutils-ppa-*` and `coreutils-uutils-*` releases are pre-built GNU coreutils `.deb`s for Ubuntu,
 so that bug reporters can compare with the latest GNU release even when their
