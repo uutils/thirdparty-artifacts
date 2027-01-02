@@ -16,6 +16,8 @@ checksum.
 | `busybox-arch-1.36.1-4` | https://archlinux.org/packages/extra/x86_64/busybox/ | GPL-2.0-only | uutils/coreutils `util/run-gnu-tests-smack-ci.sh` |
 | `grep-3.12` | https://ftp.gnu.org/gnu/grep/ | GPL-3.0-or-later | uutils/grep `util/fetch-gnu.sh` |
 | `findutils-4.11.0` | https://ftp.gnu.org/gnu/findutils/ | GPL-3.0-or-later | uutils/findutils GNU testsuite |
+| `gawk-5.3.2` | https://ftp.gnu.org/gnu/gawk/ | GPL-3.0-or-later | uutils/awk `util/fetch-gnu.sh` |
+| `gawk-5.4.2` | https://ftp.gnu.org/gnu/gawk/ | GPL-3.0-or-later | uutils/awk `util/fetch-gnu.sh` |
 | `coreutils-ppa-9.12-0ubuntu1-ppa1` | https://launchpad.net/~bamf0/+archive/ubuntu/coreutils-reference | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters (`CONTRIBUTING.md`) |
 | `coreutils-uutils-9.13-0ubuntu1-uutils1` | Built by uutils from https://ftp.gnu.org/gnu/coreutils/ with the packaging of the PPA above | GPL-3.0-or-later | uutils/coreutils `.github/workflows/fuzzing.yml`, bug reporters |
 | `busybox-1.38.0` | https://busybox.net/downloads/ | GPL-2.0-only | uutils/coreutils `GNUmakefile` (BusyBox test suite) |
